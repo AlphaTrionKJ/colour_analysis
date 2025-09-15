@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Color Analysis Instructions</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(to right, #74ABE2, #5563DE);
+            color: #333;
+            margin: 0;
+            padding: 0;
+        }
+        .container {
+            max-width: 700px;
+            background: white;
+            padding: 30px 40px;
+            margin: 60px auto;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+            animation: fadeIn 1s ease-in-out;
+        }
+        h1 {
+            text-align: center;
+            color: #333;
+            margin-bottom: 20px;
+        }
+        ul {
+            list-style-type: none;
+            padding-left: 0;
+        }
+        ul li {
+            background: #f0f4ff;
+            border-left: 5px solid #5563DE;
+            margin-bottom: 15px;
+            padding: 12px 20px;
+            border-radius: 6px;
+            font-size: 16px;
+            line-height: 1.5;
+        }
+        .agree-btn {
+            display: block;
+            width: 100%;
+            padding: 12px;
+            font-size: 18px;
+            background-color: #5563DE;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+            margin-top: 20px;
+        }
+        .agree-btn:hover {
+            background-color: #3b4db0;
+        }
+        @keyframes fadeIn {
+            from {opacity: 0; transform: translateY(20px);}
+            to {opacity: 1; transform: translateY(0);}
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Welcome to the Color Analysis Test</h1>
+        <h2>Instructions:- </h2>
+        <ul>
+            <li>You are be asked to select / arrange 8 colors in your preferred order.</li>
+            <li>Select the colors based on your current mood and intuition, not your favorite colors.</li>
+            <li>There are no right or wrong answers — just follow your instinct.</li>
+            <li>Answer all the short personality questions honestly — there are no trick questions.</li>
+            <li>After a short interval, you will repeat the same test again.</li>
+            <li>Once you select a color order, it cannot be changed for that step after submission. You are free to rearrange the colors as many times as you want before submitting.</li>
+            <li>Results will be generated based on your selections and shown in a report.</li>
+            <li>You can download the final report and keep it with you if you wish to do so.</li>
+            <li><b>It is important to take the test with a calm and tension-free mind.</b></li>        
+        </ul>
+        <form method="POST">
+            <button class="agree-btn" type="submit">I Agree</button>
+        </form>
+    </div>
+</body>
+</html>

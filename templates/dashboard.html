@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Color Analysis Dashboard</title>
+</head>
+<body>
+    <h1>Aggregate Insights Dashboard</h1>
+
+    <!-- ✅ Date Filter Form -->
+    <form method="get" action="/dashboard">
+        <label for="start_date">Start Date:</label>
+        <input type="date" id="start_date" name="start_date" value="{{ start_date }}">
+        
+        <label for="end_date">End Date:</label>
+        <input type="date" id="end_date" name="end_date" value="{{ end_date }}">
+        
+        <button type="submit">Apply Filter</button>
+    </form>
+
+    <hr>
+
+    <!-- ✅ Charts -->
+    <h2>Most Frequent First Colors</h2>
+    <img src="data:image/png;base64,{{ first_chart }}" alt="First Colors">
+
+    <h2>Most Frequent Last Colors</h2>
+    <img src="data:image/png;base64,{{ last_chart }}" alt="Last Colors">
+
+</body>
+</html>
